@@ -19,6 +19,7 @@ function App() {
         component, all <Routes> are instantiated in the 
           App.jsx file to ensure high-level compatibility. */}
           <Route class="FlexPath Final Project" path="/" element={<Home />} />
+          <Route class="BubbleSort" path="/bubble-sort" element={<BubbleSortPage />} />
           <Route class="Page Not Found" path="/*?" element={<PageNotFound />} />
         </Routes>
       </div>

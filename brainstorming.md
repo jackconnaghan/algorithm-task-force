@@ -17,3 +17,6 @@ So I will probably incorporate a login with an AuthNZ server and not set it up f
 
 Thinking about what it's going to be......
 I will set up a bubble sort page and go from there
+
+I think I will fetch a random list of movies complete with 
+various data points and then run sorting algorithms on the list and then fetch how long a sorting process took and render it to the screen
