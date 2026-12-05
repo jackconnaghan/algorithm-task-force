@@ -3,6 +3,7 @@ import { Route, Routes, Link } from "react-router-dom";
 import NavBar from './components/NavBar';
 import Home from './pages/Home';
 import './App.css'
+import PageNotFound from './pages/PageNotFound';
 
 function App() {
 
@@ -18,6 +19,7 @@ function App() {
         component, all <Routes> are instantiated in the 
           App.jsx file to ensure high-level compatibility. */}
           <Route class="FlexPath Final Project" path="/" element={<Home />} />
+          <Route class="Page Not Found" path="/*?" element={<PageNotFound />} />
         </Routes>
       </div>
     </div>
