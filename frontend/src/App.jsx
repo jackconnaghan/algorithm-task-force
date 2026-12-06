@@ -4,6 +4,7 @@ import NavBar from './components/NavBar';
 import Home from './pages/Home';
 import './App.css'
 import PageNotFound from './pages/PageNotFound';
+import BubbleSortPage from './pages/BubbleSortPage';
 
 function App() {
 

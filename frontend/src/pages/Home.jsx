@@ -29,14 +29,14 @@ function Home() {
 
             <div>
                 <div className="col home-button-layout">
-                    <Link to="/search">
-                        <button className="col home-buttons hover-home m-3">Find a Book</button>
+                    <Link to="/bubble-sort">
+                        <button className="col home-buttons hover-home m-3">Bubble Sort</button>
                     </Link>
-                    <Link to="/add">
+                    {/* <Link to="/add">
                         <button className="col home-buttons hover-home m-3">Add a Book</button>
                     </Link>
                     <Link to="/my-lists">
-                        <button className="col home-buttons hover-home m-3">Wishlists</button></Link>
+                        <button className="col home-buttons hover-home m-3">Wishlists</button></Link> */}
                 </div>
             </div>
             <div className="home-button-layout ">

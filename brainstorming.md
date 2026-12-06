@@ -20,3 +20,6 @@ I will set up a bubble sort page and go from there
 
 I think I will fetch a random list of movies complete with 
 various data points and then run sorting algorithms on the list and then fetch how long a sorting process took and render it to the screen
+
+12/6/2026
+IN establishing the TMDB APi key, I realized that I will need a resource/Auth server to handle the sending of the API key, as it cannot be shown on the frontend. I will move to the backend and begin setting up a simple resource backend to handle the api calls. This will be separate from the eventual auth server.
