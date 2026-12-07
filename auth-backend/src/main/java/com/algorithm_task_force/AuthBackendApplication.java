@@ -1,3 +1,6 @@
+//vscode sees the package differently because
+//it's looking at the context of teh whole project
+//dont worry
 package com.algorithm_task_force;
 
 import org.springframework.boot.SpringApplication;
