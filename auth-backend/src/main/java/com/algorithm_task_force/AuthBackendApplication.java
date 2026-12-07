@@ -1,4 +1,4 @@
-package com.algorithm_task_force.auth_backend;
+package com.algorithm_task_force;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
