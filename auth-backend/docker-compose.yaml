@@ -1,0 +1,14 @@
+version: '3.8'
+networks:
+  default:
+services:
+  db:
+    image: mysql:8.4
+    container_name: "auth-backend"
+    ports:
+      - "3310:3311"
+    volumes:
+      - "./.data/algos:/var/lib/mysql"
+    environment:
+      MYSQL_ROOT_PASSWORD: pass
+      MYSQL_DATABASE: algorithm_task_force
