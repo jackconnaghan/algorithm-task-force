@@ -1,0 +1,12 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: "res_backend"
+    environment:
+      MYSQL_DATABASE: algorithm_task_force
+      MYSQL_ROOT_PASSWORD: pass
+      #3306 is the MySQL port,
+    ports:
+      - "3313:3306"
+    volumes:
+      - "./.data/res_algos:/var/lib/mysql"
